@@ -5,6 +5,10 @@ const taskName = document.getElementById("taskName");
 const addTask = document.getElementById("addTask");
 const tasks = document.getElementById("tasks");
 
+// Elementos da barra de progresso
+const progressText = document.getElementById("progressText");
+const progressBar = document.getElementById("progressBar");
+
 // Elementos do painel
 const totalTasks = document.getElementById("totalTasks");
 const pendingTasks = document.getElementById("pendingTasks");
@@ -24,6 +28,15 @@ async function carregarTarefas() {
         // Calcula os indicadores
         const concluidas = lista.filter(tarefa => tarefa.isComplete).length;
         const pendentes = lista.length - concluidas;
+
+        // Calcula a porcentagem de conclusão
+        const porcentagem = lista.length === 0
+        ? 0
+        : Math.round((concluidas / lista.length) * 100);
+
+        // Atualiza a barra de progresso
+        progressText.textContent = `${porcentagem}% concluído`;
+        progressBar.style.width = `${porcentagem}%`;
 
         totalTasks.textContent = lista.length;
         pendingTasks.textContent = pendentes;
