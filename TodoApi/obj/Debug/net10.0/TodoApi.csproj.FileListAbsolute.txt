@@ -35,3 +35,45 @@ C:\Users\LAB.ADS1\Desktop\ToDo\TodoApi\obj\Debug\net10.0\refint\TodoApi.dll
 C:\Users\LAB.ADS1\Desktop\ToDo\TodoApi\obj\Debug\net10.0\TodoApi.pdb
 C:\Users\LAB.ADS1\Desktop\ToDo\TodoApi\obj\Debug\net10.0\TodoApi.genruntimeconfig.cache
 C:\Users\LAB.ADS1\Desktop\ToDo\TodoApi\obj\Debug\net10.0\ref\TodoApi.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\appsettings.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\TodoApi.staticwebassets.runtime.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\TodoApi.staticwebassets.endpoints.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\TodoApi.exe
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\TodoApi.deps.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\TodoApi.runtimeconfig.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\TodoApi.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\TodoApi.pdb
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\bin\Debug\net10.0\Scalar.AspNetCore.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.csproj.AssemblyReference.cache
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.AssemblyInfoInputs.cache
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.AssemblyInfo.cs
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.csproj.CoreCompileInputs.cache
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.sourcelink.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\scopedcss\bundle\TodoApi.styles.css
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\compressed\vhxyx2c8ek-{0}-up9lee4fql-up9lee4fql.gz
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\compressed\arz87rkdx3-{0}-up9lee4fql-up9lee4fql.gz
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\compressed\gd141igg12-{0}-yiv23m4ame-yiv23m4ame.gz
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.csproj.Up2Date
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\refint\TodoApi.dll
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.pdb
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\TodoApi.genruntimeconfig.cache
+C:\Users\marga\OneDrive\Desktop\Ester Faculdade\MinimalistApi\TodoApi\obj\Debug\net10.0\ref\TodoApi.dll

@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\LAB.ADS1\\Desktop\\ToDo\\TodoApi\\TodoApi.csproj": {}
+    "C:\\Users\\marga\\OneDrive\\Desktop\\Ester Faculdade\\MinimalistApi\\TodoApi\\TodoApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\LAB.ADS1\\Desktop\\ToDo\\TodoApi\\TodoApi.csproj": {
+    "C:\\Users\\marga\\OneDrive\\Desktop\\Ester Faculdade\\MinimalistApi\\TodoApi\\TodoApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\LAB.ADS1\\Desktop\\ToDo\\TodoApi\\TodoApi.csproj",
+        "projectUniqueName": "C:\\Users\\marga\\OneDrive\\Desktop\\Ester Faculdade\\MinimalistApi\\TodoApi\\TodoApi.csproj",
         "projectName": "TodoApi",
-        "projectPath": "C:\\Users\\LAB.ADS1\\Desktop\\ToDo\\TodoApi\\TodoApi.csproj",
-        "packagesPath": "C:\\Users\\LAB.ADS1\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\LAB.ADS1\\Desktop\\ToDo\\TodoApi\\obj\\",
+        "projectPath": "C:\\Users\\marga\\OneDrive\\Desktop\\Ester Faculdade\\MinimalistApi\\TodoApi\\TodoApi.csproj",
+        "packagesPath": "C:\\Users\\marga\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\marga\\OneDrive\\Desktop\\Ester Faculdade\\MinimalistApi\\TodoApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\LAB.ADS1\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\marga\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"

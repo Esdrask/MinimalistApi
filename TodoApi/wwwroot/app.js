@@ -1,65 +1,79 @@
 
-<!DOCTYPE html>
-<html lang="pt-BR">
+const API_URL = "/todoitems";
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+const taskName = document.getElementById("taskName");
+const addTask = document.getElementById("addTask");
+const tasks = document.getElementById("tasks");
 
-    <title>Minimalist | Minhas Tarefas</title>
+// Busca as tarefas cadastradas na API
+async function carregarTarefas() {
+    try {
+        const resposta = await fetch(API_URL);
 
-    <link rel="stylesheet" href="style.css">
-    <script src="app.js" defer></script>
-</head>
+        if (!resposta.ok) {
+            throw new Error("Não foi possível buscar as tarefas.");
+        }
 
-<body>
+        const lista = await resposta.json();
 
-    <!-- Cabeçalho -->
-    <header class="header">
-        <h1>Minimalist<span>.</span></h1>
-        <p>Organize suas tarefas. Simplifique seu dia.</p>
-    </header>
+        tasks.innerHTML = "";
 
-    <!-- Conteúdo principal -->
-    <main class="container">
+        if (lista.length === 0) {
+            tasks.textContent = "Nenhuma tarefa cadastrada.";
+            return;
+        }
 
-        <section class="welcome">
-            <h2>Minhas tarefas</h2>
-            <p>Um passo de cada vez. Organize seu dia!</p>
-        </section>
+        lista.forEach(function(tarefa) {
+            const item = document.createElement("p");
 
-        <!-- Cadastro de tarefas -->
-        <section class="task-form">
+            item.textContent =
+                (tarefa.isComplete ? "✓ " : "○ ") + tarefa.name;
 
-            <input
-                type="text"
-                id="taskName"
-                placeholder="O que você precisa fazer?"
-            >
+            tasks.appendChild(item);
+        });
 
-            <button id="addTask">
-                Adicionar tarefa
-            </button>
+    } catch (erro) {
+        console.error(erro);
+        tasks.textContent = "Erro ao carregar as tarefas.";
+    }
+}
 
-        </section>
+// Cadastra uma nova tarefa
+async function cadastrarTarefa() {
+    const nome = taskName.value.trim();
 
-        <!-- Lista de tarefas -->
-        <section class="task-list">
+    if (nome === "") {
+        alert("Digite o nome da tarefa.");
+        return;
+    }
 
-            <h3>Lista de tarefas</h3>
+    try {
+        const resposta = await fetch(API_URL, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                name: nome,
+                isComplete: false
+            })
+        });
 
-            <div id="tasks">
-                <!-- As tarefas aparecerão aqui -->
-            </div>
+        if (!resposta.ok) {
+            throw new Error("Não foi possível cadastrar a tarefa.");
+        }
 
-        </section>
+        taskName.value = "";
+        await carregarTarefas();
 
-    </main>
+    } catch (erro) {
+        console.error(erro);
+        alert("Erro ao cadastrar a tarefa.");
+    }
+}
 
-    <!-- Rodapé -->
-    <footer>
-        <p>Minimalist API | Projeto acadêmico</p>
-    </footer>
+// Quando clicar no botão, cadastra a tarefa
+addTask.addEventListener("click", cadastrarTarefa);
 
-</body>
-</html>
+// Carrega as tarefas quando a página abrir
+carregarTarefas();
