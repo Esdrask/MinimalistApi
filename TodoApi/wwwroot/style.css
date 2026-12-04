@@ -1,0 +1,116 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F6F3;
+    color: #26382E;
+}
+
+/* Cabeçalho */
+.header {
+    background-color: #263C32;
+    color: white;
+    padding: 35px 8%;
+}
+
+.header h1 {
+    font-size: 30px;
+}
+
+.header h1 span {
+    color: #A5C9A8;
+}
+
+.header p {
+    margin-top: 8px;
+    color: #D5DFD7;
+}
+
+/* Conteúdo principal */
+.container {
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 0 20px;
+}
+
+/* Apresentação */
+.welcome h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #78847C;
+    margin-bottom: 30px;
+}
+
+/* Campo de cadastro */
+.task-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.task-form input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #DCE2DC;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.task-form input:focus {
+    border-color: #456C53;
+}
+
+/* Botões */
+button {
+    background-color: #456C53;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #34533F;
+}
+
+/* Lista de tarefas */
+.task-list {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.task-list h3 {
+    margin-bottom: 20px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #78847C;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 600px) {
+    .task-form {
+        flex-direction: column;
+    }
+
+    .header {
+        padding: 25px 20px;
+    }
+}
