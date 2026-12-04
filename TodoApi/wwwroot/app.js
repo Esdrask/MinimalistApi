@@ -5,6 +5,11 @@ const taskName = document.getElementById("taskName");
 const addTask = document.getElementById("addTask");
 const tasks = document.getElementById("tasks");
 
+// Elementos do painel
+const totalTasks = document.getElementById("totalTasks");
+const pendingTasks = document.getElementById("pendingTasks");
+const completedTasks = document.getElementById("completedTasks");
+
 // Busca as tarefas
 async function carregarTarefas() {
     try {
@@ -15,6 +20,14 @@ async function carregarTarefas() {
         }
 
         const lista = await resposta.json();
+
+        // Calcula os indicadores
+        const concluidas = lista.filter(tarefa => tarefa.isComplete).length;
+        const pendentes = lista.length - concluidas;
+
+        totalTasks.textContent = lista.length;
+        pendingTasks.textContent = pendentes;
+        completedTasks.textContent = concluidas;
 
         tasks.innerHTML = "";
 

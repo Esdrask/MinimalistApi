@@ -1,26 +1,20 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Minimalist | Minhas Tarefas</title>
-
     <link rel="stylesheet" href="style.css">
     <script src="app.js" defer></script>
 </head>
-
 <body>
 
-    <!-- Cabeçalho -->
     <header class="header">
         <h1>Minimalist<span>.</span></h1>
         <p>Organize suas tarefas. Simplifique seu dia.</p>
     </header>
 
-    <!-- Conteúdo principal -->
     <main class="container">
 
         <section class="welcome">
@@ -28,35 +22,42 @@
             <p>Um passo de cada vez. Organize seu dia!</p>
         </section>
 
-        <!-- Cadastro de tarefas -->
-        <section class="task-form">
+        <!-- Painel de acompanhamento -->
+        <section class="dashboard">
 
+            <div class="dashboard-card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total de tarefas</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3 id="pendingTasks">0</h3>
+                <p>Pendentes</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h3 id="completedTasks">0</h3>
+                <p>Concluídas</p>
+            </div>
+
+        </section>
+
+        <section class="task-form">
             <input
                 type="text"
                 id="taskName"
                 placeholder="O que você precisa fazer?"
             >
-
-            <button id="addTask">
-                Adicionar tarefa
-            </button>
-
+            <button id="addTask">Adicionar tarefa</button>
         </section>
 
-        <!-- Lista de tarefas -->
         <section class="task-list">
-
             <h3>Lista de tarefas</h3>
-
-            <div id="tasks">
-                <!-- As tarefas aparecerão aqui -->
-            </div>
-
+            <div id="tasks"></div>
         </section>
 
     </main>
 
-    <!-- Rodapé -->
     <footer>
         <p>Minimalist API | Projeto acadêmico</p>
     </footer>
