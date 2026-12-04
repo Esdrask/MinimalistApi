@@ -1,5 +1,5 @@
 
-/* Configurações gerais */
+/* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
@@ -10,9 +10,10 @@ body {
     font-family: Arial, sans-serif;
     background-color: #F4F6F3;
     color: #26382E;
+    min-height: 100vh;
 }
 
-/* Cabeçalho */
+/* CABEÇALHO */
 .header {
     background-color: #263C32;
     color: white;
@@ -20,7 +21,8 @@ body {
 }
 
 .header h1 {
-    font-size: 30px;
+    font-size: 32px;
+    letter-spacing: 1px;
 }
 
 .header h1 span {
@@ -28,18 +30,18 @@ body {
 }
 
 .header p {
-    margin-top: 8px;
+    margin-top: 10px;
     color: #D5DFD7;
 }
 
-/* Conteúdo principal */
+/* CONTEÚDO PRINCIPAL */
 .container {
     max-width: 850px;
     margin: 55px auto;
     padding: 0 20px;
 }
 
-/* Apresentação */
+/* APRESENTAÇÃO */
 .welcome h2 {
     font-size: 28px;
     margin-bottom: 10px;
@@ -48,13 +50,14 @@ body {
 .welcome p {
     color: #78847C;
     margin-bottom: 30px;
+    line-height: 1.5;
 }
 
-/* Campo de cadastro */
+/* CAMPO DE CADASTRO */
 .task-form {
     display: flex;
     gap: 12px;
-    margin-bottom: 40px;
+    margin-bottom: 35px;
 }
 
 .task-form input {
@@ -64,28 +67,35 @@ body {
     border-radius: 8px;
     font-size: 15px;
     outline: none;
+    background-color: white;
 }
 
 .task-form input:focus {
     border-color: #456C53;
 }
 
-/* Botões */
+/* BOTÕES */
 button {
-    background-color: #456C53;
-    color: white;
     border: none;
-    padding: 15px 20px;
-    border-radius: 8px;
+    padding: 12px 17px;
+    border-radius: 7px;
     cursor: pointer;
-    transition: 0.3s;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.2s;
 }
 
-button:hover {
+.task-form button {
+    background-color: #456C53;
+    color: white;
+    padding: 15px 20px;
+}
+
+.task-form button:hover {
     background-color: #34533F;
 }
 
-/* Lista de tarefas */
+/* LISTA DE TAREFAS */
 .task-list {
     background-color: white;
     padding: 25px;
@@ -95,22 +105,88 @@ button:hover {
 
 .task-list h3 {
     margin-bottom: 20px;
+    font-size: 19px;
 }
 
-/* Rodapé */
+/* CARTÕES INDIVIDUAIS */
+#tasks > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 1px solid #E5EAE5;
+    border-radius: 9px;
+    background-color: #FAFBFA;
+}
+
+#tasks > div span {
+    flex: 1;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* BOTÃO CONCLUIR */
+#tasks button:nth-of-type(1) {
+    background-color: #E4EFE6;
+    color: #345C3D;
+}
+
+#tasks button:nth-of-type(1):hover {
+    background-color: #CFE2D2;
+}
+
+/* BOTÃO EDITAR */
+#tasks button:nth-of-type(2) {
+    background-color: #F4ECD9;
+    color: #80632C;
+}
+
+#tasks button:nth-of-type(2):hover {
+    background-color: #EBDDAD;
+}
+
+/* BOTÃO EXCLUIR */
+#tasks button:nth-of-type(3) {
+    background-color: #F5E3E1;
+    color: #984B45;
+}
+
+#tasks button:nth-of-type(3):hover {
+    background-color: #EBCBC7;
+}
+
+/* RODAPÉ */
 footer {
     text-align: center;
     padding: 25px;
     color: #78847C;
+    font-size: 13px;
 }
 
-/* Adaptação para celulares */
+/* ADAPTAÇÃO PARA CELULARES */
 @media (max-width: 600px) {
+    .header {
+        padding: 25px 20px;
+    }
+
+    .container {
+        margin: 35px auto;
+    }
+
     .task-form {
         flex-direction: column;
     }
 
-    .header {
-        padding: 25px 20px;
+    #tasks > div {
+        flex-wrap: wrap;
+    }
+
+    #tasks > div span {
+        flex-basis: 100%;
+    }
+
+    #tasks button {
+        flex: 1;
     }
 }
