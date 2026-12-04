@@ -41,7 +41,16 @@ async function carregarTarefas() {
                 : "Concluir";
 
             botao.addEventListener("click", function() {
-                atualizarTarefa(tarefa);
+                atualizarTarefa(tarefa, tarefa.name, !tarefa.isComplete);
+            });
+
+            // Botão editar
+            const botaoEditar = document.createElement("button");
+
+            botaoEditar.textContent = "Editar";
+
+            botaoEditar.addEventListener("click", function() {
+                editarTarefa(tarefa);
             });
 
             // Botão excluir
@@ -55,6 +64,7 @@ async function carregarTarefas() {
 
             item.appendChild(nome);
             item.appendChild(botao);
+            item.appendChild(botaoEditar);
             item.appendChild(botaoExcluir);
 
             tasks.appendChild(item);
@@ -101,7 +111,7 @@ async function cadastrarTarefa() {
 }
 
 // Atualiza uma tarefa
-async function atualizarTarefa(tarefa) {
+async function atualizarTarefa(tarefa, novoNome, novoEstado) {
     try {
         const resposta = await fetch(`${API_URL}/${tarefa.id}`, {
             method: "PUT",
@@ -109,8 +119,8 @@ async function atualizarTarefa(tarefa) {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
-                name: tarefa.name,
-                isComplete: !tarefa.isComplete
+                name: novoNome,
+                isComplete: novoEstado
             })
         });
 
@@ -124,6 +134,26 @@ async function atualizarTarefa(tarefa) {
         console.error(erro);
         alert("Não foi possível atualizar a tarefa.");
     }
+}
+
+// Edita o nome da tarefa
+async function editarTarefa(tarefa) {
+    const novoNome = prompt("Digite o novo nome da tarefa:", tarefa.name);
+
+    if (novoNome === null) {
+        return;
+    }
+
+    if (novoNome.trim() === "") {
+        alert("O nome da tarefa não pode ficar vazio.");
+        return;
+    }
+
+    await atualizarTarefa(
+        tarefa,
+        novoNome.trim(),
+        tarefa.isComplete
+    );
 }
 
 // Exclui uma tarefa
